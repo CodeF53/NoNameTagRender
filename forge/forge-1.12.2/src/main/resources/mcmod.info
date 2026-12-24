@@ -1,16 +1,16 @@
 [
   {
-    "modid": "golden_dandelion",
-    "name": "Golden Dandelion",
-    "description": "Backports the newly added Golden Dandelion, a flower that permanently pauses the aging of baby mobs when fed to them.",
-    "version": "1.0.6.3",
+    "modid": "nonametag",
+    "name": "No Name Tag Render",
+    "description": "Disables rendering of nametag for nametagged entities",
+    "version": "${version}",
     "credits": "",
-    "logoFile": "",
-    "mcversion": "1.12.2",
-    "url": "https://www.derekchen.dev/",
+    "logoFile": "icon.png",
+    "mcversion": "${mcversion}",
+    "url": "https://modrinth.com/user/F53",
     "updateUrl": "",
     "authorList": [
-      "DerexXD"
+      "F53"
     ],
     "dependencies": [],
     "dependants": [],

@@ -1,17 +1,29 @@
 modLoader="javafml"
 loaderVersion="[43,)"
-license="MIT"
+license="unlicense"
 
 [[mods]]
-modId="tutorialmod"
-version="1.0"
-displayName="Tutorial Mod"
-#updateJSONURL="https://change.me.example.invalid/updates.json"
-#displayURL="https://change.me.to.your.mods.homepage.example.invalid/"
-displayURL="https://www.derekchen.dev/"
-logoFile="examplemod.png"
-credits="DerexXD"
-authors="DerexXD"
+modId="nonametag"
+version="${file.jarVersion}"
+displayName="No Name Tag Render"
+displayURL="https://modrinth.com/user/F53"
+logoFile="icon.png"
+authors="F53"
+displayTest="IGNORE_ALL_VERSION"
 description='''
-A 1.19 Forge Modding Tutorial.
+Disables rendering of nametag for nametagged entities
 '''
+
+[[dependencies.nonametag]]
+    modId="forge"
+    mandatory=true
+    versionRange="[43,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.nonametag]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.19.2,1.20)"
+    ordering="NONE"
+    side="BOTH"

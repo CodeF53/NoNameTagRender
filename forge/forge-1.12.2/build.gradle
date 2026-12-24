@@ -11,9 +11,9 @@ buildscript {
 apply plugin: 'net.minecraftforge.gradle'
 apply plugin: 'eclipse'
 
-version = '1.0.6.3'
-group = 'net.derexxd.goldendandelion'
-archivesBaseName = 'golden_dandelion'
+version = "${project.mod_version}-${project.minecraft_version}-${project.modloader}"
+group = 'net.f53.nonametag'
+archivesBaseName = project.archives_base_name
 
 sourceCompatibility = targetCompatibility = '1.8'
 compileJava {
@@ -21,7 +21,6 @@ compileJava {
 	options.encoding = 'UTF-8'
 }
 
-// FG 3 puts classes and resources in separate dirs; Forge 1.12 dev expects them together.
 sourceSets {
 	main {
 		output.resourcesDir = output.classesDir
@@ -30,8 +29,6 @@ sourceSets {
 
 minecraft {
 	mappings channel: 'snapshot', version: '20171003-1.12'
-
-	accessTransformer = file('src/main/resources/META-INF/accesstransformer.cfg')
 
 	runs {
 		client {
@@ -48,22 +45,23 @@ minecraft {
 }
 
 dependencies {
-	minecraft 'net.minecraftforge:forge:1.12.2-14.23.5.2860'
+	minecraft "net.minecraftforge:forge:${project.minecraft_version}-${project.forge_version}"
 }
 
 jar {
-	// Dev-only workaround for ForgeGradle injecting Side.BUKKIT; must not ship in the mod jar.
 	exclude 'net/minecraftforge/fml/relauncher/Side.class'
 }
 
+jar.finalizedBy('reobfJar')
+
 processResources {
-	inputs.property 'version', project.version
-	inputs.property 'mcversion', '1.12.2'
+	inputs.property 'version', project.mod_version
+	inputs.property 'mcversion', project.minecraft_version
 	duplicatesStrategy = DuplicatesStrategy.INCLUDE
 
 	from(sourceSets.main.resources.srcDirs) {
 		include 'mcmod.info'
-		expand 'version': project.version, 'mcversion': '1.12.2'
+		expand 'version': project.mod_version, 'mcversion': project.minecraft_version
 	}
 
 	from(sourceSets.main.resources.srcDirs) {

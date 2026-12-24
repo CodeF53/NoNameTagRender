@@ -32,7 +32,7 @@ if "%DIRNAME%" == "" set DIRNAME=.
 set APP_BASE_NAME=%~n0
 set APP_HOME=%DIRNAME%
 
-@rem Project-local JDK 8 for Forge 1.12.2 (setlocal scope only — does NOT change system JAVA_HOME).
+@rem Project-local JDK 8 for Forge 1.12.2 (setlocal scope only ??? does NOT change system JAVA_HOME).
 @rem Optional one-line override: create jdk.local in this folder with your JDK 8 path.
 set "PROJECT_JAVA_HOME="
 if exist "%APP_HOME%jdk.local" (

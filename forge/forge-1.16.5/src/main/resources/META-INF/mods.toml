@@ -1,26 +1,26 @@
 modLoader="javafml"
 loaderVersion="[36,)"
-license="MIT"
+license="unlicense"
 
 [[mods]]
-modId="xmod"
+modId="nonametag"
 version="${file.jarVersion}"
-displayName="X Mod"
-displayURL="https://www.derekchen.dev/"
-credits="Thanks for this mod goes to Java, Minecraft and Forge"
-authors="DerexXD"
+displayName="No Name Tag Render"
+displayURL="https://modrinth.com/user/F53"
+logoFile="icon.png"
+authors="F53"
 description='''
-A blank Mod that can be the foundation of others.
+Disables rendering of nametag for nametagged entities
 '''
 
-[[dependencies.xmod]]
+[[dependencies.nonametag]]
     modId="forge"
     mandatory=true
     versionRange="[36,)"
     ordering="NONE"
     side="BOTH"
 
-[[dependencies.xmod]]
+[[dependencies.nonametag]]
     modId="minecraft"
     mandatory=true
     versionRange="[1.16.5,1.17)"
